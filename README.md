@@ -1,2 +1,2 @@
 # pitch-timer
- well-paced presentations without distraction
+ A mobile app to help pitchers with well-paced presentations without distraction
