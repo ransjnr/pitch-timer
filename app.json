@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Pitch Timer",
+    "slug": "pitch-timer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "description": "A lightweight pitch timing app for focused, well-paced presentations."
+  }
+}
